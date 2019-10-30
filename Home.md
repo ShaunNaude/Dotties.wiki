@@ -5,6 +5,9 @@
 * WM: i3
 * Icon Theme: Paper
 * GTK Theme: Materia-dark
+* rofi for Menu
+* i3bar
+
 
 ![](https://github.com/ShaunNaude/Dotties/blob/master/screenshots/Screenshot_1.png)
 
