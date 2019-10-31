@@ -2,7 +2,7 @@
 
 * OS: Arch Linux
 * Shell: zsh
-* WM: i3
+* WM: i3-gaps
 * Icon Theme: Paper
 * GTK Theme: Materia-dark
 * rofi for Menu
