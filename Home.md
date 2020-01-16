@@ -1,4 +1,4 @@
-# **My first Arch Linux rice**
+# **My Linux Setup**
 
 * OS: Arch Linux
 * Shell: zsh
